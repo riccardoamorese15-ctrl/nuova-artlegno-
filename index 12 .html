@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuova ArtLegno</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --wood:#8b5a2b;
+    --dark:#2b1a12;
+    --light:#f6efe9;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#333;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') center/cover no-repeat;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(43,26,18,0.65);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero h1{font-size:44px;}
+
+.btn{
+    background:var(--wood);
+    color:white;
+    padding:12px 20px;
+    border-radius:10px;
+    text-decoration:none;
+    display:inline-block;
+    margin-top:15px;
+}
+
+/* SEZIONI */
+.section{
+    padding:70px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:var(--dark);
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* CARD */
+.card{
+    background:#fff;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+/* WHY */
+.why{
+    background:var(--light);
+}
+
+/* REVIEWS */
+.review{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.stars{
+    color:gold;
+    margin-bottom:10px;
+}
+
+/* CONTACT */
+.contact{
+    background:var(--dark);
+    color:white;
+    padding:40px;
+    border-radius:12px;
+}
+
+/* MAP */
+iframe{
+    width:100%;
+    height:300px;
+    border:0;
+    border-radius:12px;
+    margin-top:20px;
+}
+
+/* FORM */
+form{
+    margin-top:15px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border-radius:8px;
+    border:none;
+}
+
+/* FLOAT CALL */
+.call-btn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:var(--wood);
+    color:white;
+    padding:15px 18px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Nuova ArtLegno</h1>
+        <p>Tradizione artigianale, innovazione su misura</p>
+
+        <a href="tel:+390883953059" class="btn">📞 Chiama Ora</a>
+        <a href="#contatti" class="btn">Richiedi Preventivo</a>
+    </div>
+</section>
+
+<!-- CHI SIAMO -->
+<section class="section">
+    <h2>Chi Siamo</h2>
+    <p style="text-align:center;max-width:800px;margin:auto;">
+   Nuova ArtLegno è un'azienda con sede ad Andria, nel cuore della provincia di Barletta-Andria-Trani, specializzata nella lavorazione del legno e nella realizzazione di arredi su misura per interni ed esterni.
+
+La nostra filosofia unisce la tradizione artigianale alla precisione moderna: ogni progetto nasce dall'ascolto delle esigenze del cliente e si concretizza con materiali di qualità e cura nei dettagli.
+
+Affidabilità, competenza e passione sono i valori che ci guidano ogni giorno nel trasformare il legno in opere uniche.
+    </p>
+</section>
+
+<!-- PERCHÉ SCEGLIERE NOI -->
+<section class="section why">
+    <h2>Perché scegliere noi</h2>
+
+    <p style="text-align:center;max-width:850px;margin:auto;margin-bottom:40px;">
+        Scegliere Nuova ArtLegno significa affidarsi a professionisti del legno che uniscono
+        esperienza artigianale, cura del dettaglio e soluzioni personalizzate.
+        Ogni progetto viene seguito con attenzione dal primo contatto fino alla consegna finale.
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="card-content">
+                <h3>🪵 Lavorazione artigianale</h3>
+                <p>Ogni pezzo è realizzato con cura, precisione e passione artigiana.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>🎯 Su misura</h3>
+                <p>Progetti personalizzati in base alle esigenze del cliente.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>⭐ Qualità garantita</h3>
+                <p>Materiali selezionati per durata, estetica e resistenza.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>⏱️ Puntualità</h3>
+                <p>Rispettiamo sempre tempi e accordi stabiliti.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SERVIZI -->
+<section class="section">
+    <h2>I Nostri Servizi</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://finestrewnd.it/media/news-uploads/abbinare-porte-infissi-wnd-porte-vega.jpg">
+            <div class="card-content"><h3>Infissi e porte</h3></div>
+        </div>
+
+        <div class="card">
+            <img src="https://www.festatendebrescia.it/images/stories/virtuemart/product/opera4.jpg">
+            <div class="card-content"><h3>Strutture esterne</h3></div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROGETTI -->
+<section class="section">
+    <h2>I Nostri Progetti</h2>
+
+    <div class="grid">
+        <div class="card"><img src="https://lh3.googleusercontent.com/p/AF1QipNIrtBimdJyEPrWq2cpPXIztEYxfqoEgUzXY_hQ=s1360-w1360-h1020-rw"></div>
+        <div class="card"><img src="https://lh3.googleusercontent.com/p/AF1QipO1fOLKudQlOgJXlm4QennHWdk1FfQHKqESzb8Y=s1360-w1360-h1020-rw"></div>
+        <div class="card"><img src="https://lh3.googleusercontent.com/p/AF1QipPIoAU7sZZ_tp1bhDHPNzct1NxfRNvhJsxS7JV3=s1360-w1360-h1020-rw"></div>
+        <div class="card"><img src="https://lh3.googleusercontent.com/p/AF1QipMduaq4grHm1UEf7cSHDXfrgTqBXMMqMLgtqpxb=s1360-w1360-h1020-rw"></div>
+    </div>
+</section>
+<!-- RECENSIONI -->
+<section class="section" style="background:#f6efe9;">
+    <h2>Recensioni Clienti</h2>
+
+    <div class="grid">
+
+        <div class="review">
+            <div class="stars">★★★★★</div>
+            “Lavoro perfetto e tempi rispettati.”
+            <br><strong>- Marco R.</strong>
+        </div>
+
+        <div class="review">
+            <div class="stars">★★★★★</div>
+            “Artigiani seri e molto professionali.”
+            <br><strong>- Angela P.</strong>
+        </div>
+
+        <div class="review">
+            <div class="stars">★★★★☆</div>
+            “Ottima qualità e grande precisione.”
+            <br><strong>- Giuseppe L.</strong>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTATTI -->
+<section class="section" id="contatti">
+    <h2>Contattaci</h2>
+
+    <div class="contact">
+
+        <p>📍 Via Don Riccardo Lotti, 142 - Andria (BT)</p>
+        <p>📞 <a href="tel:+390883953059" style="color:white;">0883 953059</a></p>
+
+        <iframe src="https://www.google.com/maps?q=Via+Don+Riccardo+Lotti+142+Andria&output=embed"></iframe>
+
+        <h3 style="margin-top:20px;">Richiedi un preventivo</h3>
+
+        <form>
+            <input type="text" placeholder="Nome">
+            <input type="text" placeholder="Cognome">
+            <input type="email" placeholder="Email">
+            <button class="btn">Invia richiesta</button>
+        </form>
+
+    </div>
+</section>
+
+<!-- CALL BUTTON -->
+<a href="tel:+390883953059" class="call-btn">📞 Chiama</a>
+
+</body>
+</html>
